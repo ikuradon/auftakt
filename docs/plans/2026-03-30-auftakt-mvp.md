@@ -244,7 +244,7 @@ export type {
 
 - [x] **Step 6: 依存関係をインストール**
 
-Run: `cd /root/src/github.com/ikuradon/auftakt && pnpm install`
+Run: `pnpm install`
 Expected: 依存関係がインストールされ `node_modules` が作成される
 
 - [x] **Step 7: TypeScript のコンパイルチェック**
